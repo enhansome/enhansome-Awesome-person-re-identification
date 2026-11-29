@@ -627,7 +627,7 @@
             "open_issues": 1,
             "owner": "PengBoXiangShang",
             "repo": "deepchange",
-            "stars": 161,
+            "stars": 162,
             "topics": [
               "benchmark",
               "clothes-change",
@@ -2035,7 +2035,7 @@
             "open_issues": 164,
             "owner": "KaiyangZhou",
             "repo": "deep-person-reid",
-            "stars": 4949,
+            "stars": 4950,
             "topics": [
               "computer-vision",
               "cross-domain",
@@ -2337,7 +2337,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:50:17.633Z",
+    "last_updated": "2026-11-29T02:58:49.509Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Person Re-identification",
