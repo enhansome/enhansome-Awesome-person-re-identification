@@ -1275,7 +1275,7 @@
             "open_issues": 27,
             "owner": "microsoft",
             "repo": "Relation-Aware-Global-Attention-Networks",
-            "stars": 376,
+            "stars": 377,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -1836,7 +1836,7 @@
             "open_issues": 18,
             "owner": "mangye16",
             "repo": "ReID-Survey",
-            "stars": 759,
+            "stars": 760,
             "topics": [
               "deep-learning",
               "person-re-identification",
@@ -2337,7 +2337,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:58:49.509Z",
+    "last_updated": "2026-11-30T03:20:00.624Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Person Re-identification",
