@@ -526,7 +526,7 @@
             "open_issues": 2,
             "owner": "WildlifeDatasets",
             "repo": "wildlife-datasets",
-            "stars": 222,
+            "stars": 223,
             "topics": [
               "dataset",
               "datasets",
@@ -977,7 +977,7 @@
             "open_issues": 39,
             "owner": "damo-cv",
             "repo": "TransReID",
-            "stars": 1071,
+            "stars": 1072,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -1968,7 +1968,7 @@
             "open_issues": 172,
             "owner": "layumi",
             "repo": "Person_reID_baseline_pytorch",
-            "stars": 4459,
+            "stars": 4460,
             "topics": [
               "awesome-reid",
               "baseline",
@@ -2035,7 +2035,7 @@
             "open_issues": 164,
             "owner": "KaiyangZhou",
             "repo": "deep-person-reid",
-            "stars": 4954,
+            "stars": 4956,
             "topics": [
               "computer-vision",
               "cross-domain",
@@ -2121,7 +2121,7 @@
             "open_issues": 11,
             "owner": "layumi",
             "repo": "person-reid-3d",
-            "stars": 271,
+            "stars": 270,
             "topics": [
               "3d",
               "dukemtmc-reid",
@@ -2337,7 +2337,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:43:43.492Z",
+    "last_updated": "2026-12-02T17:22:14.624Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Person Re-identification",
