@@ -98,7 +98,7 @@
             "open_issues": 4,
             "owner": "luanshiyinyang",
             "repo": "awesome-multiple-object-tracking",
-            "stars": 1504,
+            "stars": 1503,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -119,7 +119,7 @@
             "open_issues": 4,
             "owner": "xuehaouwa",
             "repo": "Awesome-Trajectory-Prediction",
-            "stars": 1246,
+            "stars": 1248,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -146,7 +146,7 @@
             "open_issues": 14,
             "owner": "MPI-Lab",
             "repo": "MLLM4Text-ReID",
-            "stars": 92,
+            "stars": 91,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -256,7 +256,7 @@
             "open_issues": 2,
             "owner": "QinYang79",
             "repo": "RDE",
-            "stars": 131,
+            "stars": 132,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -277,7 +277,7 @@
             "open_issues": 16,
             "owner": "hwz-zju",
             "repo": "Instruct-ReID",
-            "stars": 198,
+            "stars": 197,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -373,7 +373,7 @@
             "open_issues": 6,
             "owner": "LinlyAC",
             "repo": "VDT-AGPReID",
-            "stars": 62,
+            "stars": 63,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -402,7 +402,7 @@
         {
           "node_type": "item",
           "title": "17) \"Activity-Biometrics: Person Identification from Daily Activities\" [paper",
-          "description": "sacrcv/Activity-Biometrics",
+          "description": "shehreen3764azad/Activity-Biometrics",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -413,7 +413,7 @@
             "license": "NOASSERTION",
             "last_commit": "2026-10-08T23:47:27Z",
             "open_issues": 0,
-            "owner": "sacrcv",
+            "owner": "shehreen3764azad",
             "repo": "Activity-Biometrics",
             "stars": 2,
             "topics": []
@@ -463,7 +463,7 @@
             "open_issues": 4,
             "owner": "jurgendn",
             "repo": "CVSL_LReID",
-            "stars": 10,
+            "stars": 11,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -522,11 +522,11 @@
             "id": 546057103,
             "language": "Jupyter Notebook",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T13:02:54Z",
-            "open_issues": 2,
+            "last_commit": "2027-01-01T13:14:43Z",
+            "open_issues": 1,
             "owner": "WildlifeDatasets",
             "repo": "wildlife-datasets",
-            "stars": 223,
+            "stars": 226,
             "topics": [
               "dataset",
               "datasets",
@@ -627,7 +627,7 @@
             "open_issues": 1,
             "owner": "PengBoXiangShang",
             "repo": "deepchange",
-            "stars": 162,
+            "stars": 166,
             "topics": [
               "benchmark",
               "clothes-change",
@@ -698,7 +698,7 @@
             "open_issues": 13,
             "owner": "liyuke65535",
             "repo": "Part-Aware-Transformer",
-            "stars": 46,
+            "stars": 47,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -767,7 +767,7 @@
             "open_issues": 4,
             "owner": "Shuyu-XJTU",
             "repo": "APTM",
-            "stars": 176,
+            "stars": 178,
             "topics": [
               "attribute-prompt-learning",
               "image-text-alignment",
@@ -800,7 +800,7 @@
             "open_issues": 20,
             "owner": "VlSomers",
             "repo": "bpbreid",
-            "stars": 263,
+            "stars": 265,
             "topics": [
               "computer-vision",
               "deep-learning",
@@ -977,7 +977,7 @@
             "open_issues": 39,
             "owner": "damo-cv",
             "repo": "TransReID",
-            "stars": 1072,
+            "stars": 1074,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -1218,7 +1218,7 @@
             "open_issues": 1,
             "owner": "bismex",
             "repo": "HiCMD",
-            "stars": 81,
+            "stars": 82,
             "topics": [
               "cross-modality-re-identification",
               "cvpr",
@@ -1254,7 +1254,7 @@
             "open_issues": 3,
             "owner": "whj363636",
             "repo": "Adversarial-attack-on-Person-ReID-With-Deep-Mis-Ranking",
-            "stars": 99,
+            "stars": 98,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -1317,7 +1317,7 @@
             "open_issues": 4,
             "owner": "wangguanan",
             "repo": "HOReID",
-            "stars": 207,
+            "stars": 208,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -1480,7 +1480,7 @@
             "open_issues": 45,
             "owner": "NVlabs",
             "repo": "DG-Net",
-            "stars": 1298,
+            "stars": 1299,
             "topics": [
               "apex",
               "cuhk-np",
@@ -1557,7 +1557,7 @@
             "open_issues": 6,
             "owner": "sjtuzq",
             "repo": "person_search_gcn",
-            "stars": 130,
+            "stars": 131,
             "topics": [
               "graph-convolutional-networks",
               "person-search",
@@ -1776,7 +1776,7 @@
             "open_issues": 7,
             "owner": "layumi",
             "repo": "Person-reID_GAN",
-            "stars": 323,
+            "stars": 322,
             "topics": [
               "gan",
               "iccv2017",
@@ -1968,7 +1968,7 @@
             "open_issues": 172,
             "owner": "layumi",
             "repo": "Person_reID_baseline_pytorch",
-            "stars": 4460,
+            "stars": 4461,
             "topics": [
               "awesome-reid",
               "baseline",
@@ -2008,7 +2008,7 @@
             "open_issues": 14,
             "owner": "NEU-Gou",
             "repo": "awesome-reid-dataset",
-            "stars": 1111,
+            "stars": 1113,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -2035,7 +2035,7 @@
             "open_issues": 164,
             "owner": "KaiyangZhou",
             "repo": "deep-person-reid",
-            "stars": 4956,
+            "stars": 4962,
             "topics": [
               "computer-vision",
               "cross-domain",
@@ -2068,7 +2068,7 @@
             "open_issues": 9,
             "owner": "mangye16",
             "repo": "Cross-Modal-Re-ID-baseline",
-            "stars": 403,
+            "stars": 404,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:38.345Z"
@@ -2089,7 +2089,7 @@
             "open_issues": 12,
             "owner": "layumi",
             "repo": "Image-Text-Embedding",
-            "stars": 297,
+            "stars": 298,
             "topics": [
               "bidirectional-retrieval",
               "cross-modal-retrieval",
@@ -2266,10 +2266,10 @@
             "language": "CSS",
             "license": "MIT",
             "last_commit": "2023-11-22T02:04:15Z",
-            "open_issues": 3,
+            "open_issues": 5,
             "owner": "handong1587",
             "repo": "handong1587.github.io",
-            "stars": 3132,
+            "stars": 3131,
             "topics": [
               "computer-vision",
               "deep-learning",
@@ -2337,7 +2337,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T17:22:14.624Z",
+    "last_updated": "2027-01-02T02:36:55.257Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Person Re-identification",
@@ -2349,7 +2349,7 @@
       "open_issues": 2,
       "owner": "bismex",
       "repo": "Awesome-person-re-identification",
-      "stars": 1370,
+      "stars": 1371,
       "topics": [
         "awesome",
         "awesome-list",
